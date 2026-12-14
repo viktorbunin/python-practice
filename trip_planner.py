@@ -27,15 +27,3 @@ print(f"{f'Hotel ({num_of_nights} nights @ ${avg_nightly_rate:.2f}):':<35} ${acc
 print(f"{f'Food ({num_of_nights + 1} days @ ${daily_food_budget:.2f}):':<35} ${food_cost:.2f}")
 print("-----------------------------")
 print(f"{f'Estimated Total:':<35} ${total_trip_cost:.2f}")
-
-
-
-
-
-# print(f"{f'Gas ({gallons_needed:.2f} gal @ ${gas_price:.2f}/gal):':<45} ${fuel_cost:>8.2f}")
-# print(f"{f'Hotel ({num_of_nights} nights @ ${avg_nightly_rate:.2f}):':<45} ${accommodation_cost:>8.2f}")
-# print(f"{f'Food ({num_of_nights + 1} days @ ${daily_food_budget:.2f}):':<45} ${food_cost:>8.2f}")
-# print("-" * 55)
-# print(f"{'Estimated Total:':<45} ${total_trip_cost:>8.2f}")
-
-
