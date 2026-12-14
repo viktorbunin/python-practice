@@ -36,7 +36,7 @@ print("=" * 40)
 print(f"{' ' * 10}STORE RECEIPT")
 print("=" * 40)
 
-print(f"{item1_name:<15} ${item1_price_float} x {item1_qty_int} {f'${item1_total:.2f}':>9}")
+print(f"{item1_name:<15} ${item1_price_float:.2f} x {item1_qty_int} {f'${item1_total:.2f}':>9}")
 print(f"{item2_name:<15} ${item2_price_float:.2f} x {item2_qty_int} {f'${item2_total:.2f}':>9}")
 print(f"{item3_name:<15} ${item3_price_float:.2f} x {item3_qty_int} {f'${item3_total:.2f}':>9}")
 print("-" * 40)
