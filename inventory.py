@@ -33,11 +33,11 @@ if update_product in inventory:
 
 low_stock_threshold = 10
 
-low_stock_items = {}
+low_stock_items = set()
 
 for item, details in inventory.items():
     if details['quantity'] < low_stock_threshold:
-        low_stock_items[item] = details
+        low_stock_items.add(item)
 
 if low_stock_items:
     print("\n--- Low Stock Items ---")

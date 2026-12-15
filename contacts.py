@@ -61,6 +61,3 @@ contacts[new_key] = {
 
 print(f"\n{new_full} added successfully!")
 display_contacts()
-
-# Output
-# In both groups: {'bob', 'diana'} In A but not B: {'alice', 'charlie'} In either group: {'alice', 'bob', 'charlie', 'diana', 'eve', 'frank'}
