@@ -69,3 +69,12 @@ while True:
 print(f"\nFinal average: {sum(scores) / len(scores):.1f}")
 # Optionally re-print the full analysis:
 # analyze_scores(scores)
+
+
+# The first thing it did was to catch a bug in the code I wrote. I used a dictionary to pair numeric and letter grades, but this was a mistake because if two students get the same score, it'll only be saved once, since dictionaries only hold unique values. I did math on my dictionary, but the AI suggests using the scores list as the source of truth.
+# It then defined functions that I was previously just writing out as code. It started with the get_grade function so you could easily get a letter grade based on a numeric score. Then it defined an analyze_scores function that did all the calculations and also printed the report. It also caught an edge case so the function could gracefully handle being passed a list with zero scores.
+# It also changed how I was counting how many students got each grade. Before I created a variable to hold how many As, Bs, etc. there were. It instead imported a counter tool from the collections module and defined a new variable so that grade_counts = Counter(grades). Then it created a loop so that for each letter in "ABCDF" it would find that letter in grade_counts and printf to show the count of that letter to show how many students received that grade.
+# Also a small thing is that it counted failing by subtracting passing from total, rather than doing two list reads as I was previously doing.
+# When it came time to add more scores thankfully there were fewer changes. It added a .strip to the input to catch edge cases and cleaned up my or statement to be instead if not 0 <= new_score <= 100 but otherwise left it unchanged.
+
+# I accepted all the code and verified it still runs.
